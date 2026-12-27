@@ -20,6 +20,18 @@ the two programs, and build the files that go into the game's folder.
 
 The opening movie's studio logo is left as it is.
 
+## Installing
+
+Run `QOH99SE_English_Patch.exe` (from the releases) and pick the game's folder. It works on a plain
+copy and on one set up for QOH99 Caster. It holds no game data: every English file is made from
+your own copy (VPatch patches), and the files it replaces are kept in `_original`. The uninstaller
+puts them back.
+
+- **Standalone:** start `qoh99_en.exe`. On Windows 10/11 it needs the same compatibility fix as
+  the original, made for `qoh99_en.exe`.
+- **QOH99 Caster:** start the caster as usual. The caster keeps two win quotes in Japanese,
+  because it checks those files.
+
 ## Building
 
 You need:
@@ -35,6 +47,12 @@ python3 build.py "path/to/Queen of Heart '99 SE" out
 ```
 
 `out/` holds the files to copy over the game's folder. The game's own files are only read.
+To build the installer from that output (needs makensis, which includes VPatch and GenPat):
+
+```
+installer/make.sh "path/to/Queen of Heart '99 SE" out release
+```
+
 
 | File | What it is |
 |---|---|
@@ -59,6 +77,7 @@ python3 build.py "path/to/Queen of Heart '99 SE" out
 - `tools/qohimg.py`: `.Img` ⇄ PNG (`unpack`, `pack`, `roundtrip`: byte-exact)
 - `tools/qohexe.py`, `tools/cfgexe.py`: the qoh99.exe and Config.exe patches. These are C and assembly in `tools/patches/`, built by `tools/cpatch.py`.
 - `tools/runtime.py`: builds `dsound.dll` from `tools/patches/runtime/`
+- `installer/`: the NSIS installer (`qoh99.nsi`) and its patches (`payload.py`)
 
 ## Credits
 
