@@ -47,12 +47,6 @@ python3 build.py "path/to/Queen of Heart '99 SE" out
 ```
 
 `out/` holds the files to copy over the game's folder. The game's own files are only read.
-To build the installer from that output (needs makensis, which includes VPatch and GenPat):
-
-```
-installer/make.sh "path/to/Queen of Heart '99 SE" out release
-```
-
 
 | File | What it is |
 |---|---|
@@ -61,6 +55,12 @@ installer/make.sh "path/to/Queen of Heart '99 SE" out release
 | `Config.exe` | the settings program in English |
 | `System/` | the English pictures |
 | `English/` | two win quotes that QOH99 Caster checks. `qoh99_en.exe` reads them from here, so the caster keeps seeing the Japanese ones in `System/WinMes`. |
+
+To build the installer from that output (needs makensis, which includes VPatch and GenPat):
+
+```
+installer/make.sh "path/to/Queen of Heart '99 SE" out release
+```
 
 ## Layout
 
