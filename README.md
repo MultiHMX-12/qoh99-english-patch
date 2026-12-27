@@ -4,6 +4,11 @@ An English translation of *Queen of Heart '99 SE* (Watanabe Seisakusho, 1999). A
 game's text is drawn into its pictures. The tools here redraw those pictures in English, patch
 the two programs, and build the files that go into the game's folder.
 
+| | |
+|---|---|
+| ![Config screen](screenshots/config.png) | ![Character and stage select](screenshots/stage_select.png) |
+| ![Fight](screenshots/fight.png) | ![Win quote](screenshots/win_quote.png) |
+
 ## What is translated
 
 - Character names in battle and in the memory album, plus the stage list
